@@ -1,0 +1,8 @@
+On-board references 38, groups 45, missing assignments []
+Missing groups []
+Unexpected groups []
+KiCad 10.0.8
+ERC errors {}
+Parity {}
+DRC {} excluded 0
+Unconnected 0

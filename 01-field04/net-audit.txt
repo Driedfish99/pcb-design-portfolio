@@ -1,0 +1,67 @@
+Field04 / unbuilt design study / 4 copper layers / 83 x 62 mm
+38 on-board refs, 34 fitted positions, 27 SMT, 7 THT, 4 NPTH mounts, no DNP. CPL = SMT only, lower left (x right/y up), mm. Checked per-reference, angle, side and origin against saved board.
+Board SHA256 fe7df1aaa4133fb0fbd53c056dc94fc5cdbb65c9e2c79e98e078094895f9a2ff
+Schematic SHA256 668d7e8e2d215b397b4ec0114061b10dd0d9576cdbd2f0c84be8e7dd83c24359
+45 endpoint groups incl. singletons. Exact match to design intent and saved pads, incl. repeated switch pins.
+Net labels below omit the leading sheet slash. Pin numbers are physical package numbers.
+A1 Raspberry Pi Pico H @(16.9, 3.3) rot 0  1=TX, 2=RX, 3=GND, 4=KEY1, 5=KEY2, 6=NC, 7=NC, 8=GND, 9=OK, 10=REC, 11=NC, 12=NC, 13=GND, 14=NC, 15=NC, 16=NC, 17=NC, 18=GND, 19=NC, 20=NC, 21=NC, 22=NC, 23=GND, 24=NC, 25=NC, 26=SDA, 27=SCL, 28=GND, 29=RDY, 30=NC, 31=NC, 32=NC, 33=NC, 34=NC, 35=NC, 36=V3V3, 37=NC, 38=GND, 39=NC, 40=NC
+C1 100n @(48.5, 45) rot -90  1=AIN0, 2=GND
+C2 100n @(51.8, 45) rot -90  1=AIN1, 2=GND
+C3 100n @(59.2, 45) rot -90  1=AIN2, 2=GND
+C4 100n @(62.5, 45) rot -90  1=AIN3, 2=GND
+C5 100n @(61.25, 39.5) rot 0  1=V3V3, 2=GND
+C6 1u @(65, 39.5) rot 0  1=V3V3, 2=GND
+C7 100n @(55, 21.095) rot 0  1=V3V3, 2=GND
+C8 10u @(41, 12.8) rot 0  1=V3V3, 2=GND
+D1 RED @(73.7, 14) rot 180  1=GND, 2=L0
+D2 RED @(73.7, 19) rot 180  1=GND, 2=L1
+D3 RED @(73.7, 24) rot 180  1=GND, 2=L2
+J1 CH0 @(40.345, 57) rot 0  1=IN0, 2=GND
+J2 CH1 @(49.795, 57) rot 0  1=IN1, 2=GND
+J3 CH2 @(59.295, 57) rot 0  1=IN2, 2=GND
+J4 CH3 @(69.595, 57) rot 0  1=IN3, 2=GND
+J5 PANEL @(55, 6.5) rot 0  1=GND, 2=V3V3, 3=SDA, 4=SCL
+J6 UART0 @(8.25, 9.75) rot 0  1=TX, 2=RX, 3=GND
+R1 1k @(40.345, 49.3) rot 90  1=IN0, 2=AIN0
+R10 1k @(69.5, 14) rot 0  1=OK, 2=L0
+R11 1k @(69.5, 19) rot 0  1=REC, 2=L1
+R12 1k @(69.5, 24) rot 0  1=V3V3, 2=L2
+R2 1k @(49.795, 49.3) rot 90  1=IN1, 2=AIN1
+R3 1k @(59.295, 49.3) rot 90  1=IN2, 2=AIN2
+R4 1k @(69.595, 49.3) rot 90  1=IN3, 2=AIN3
+R5 3.3k @(45, 30.5) rot 0  1=V3V3, 2=SDA
+R6 3.3k @(45, 33) rot 0  1=V3V3, 2=SCL
+R7 10k @(48.8, 37.4) rot 0  1=V3V3, 2=RDY
+R8 10k @(9, 23.7) rot 0  1=V3V3, 2=KEY1
+R9 10k @(9, 37.7) rot 0  1=V3V3, 2=KEY2
+SW1 MODE @(8, 29.5) rot 0  1=KEY1, 2=GND
+SW2 MARK @(8, 43.5) rot 0  1=KEY2, 2=GND
+U1 ADS1115IDGS @(55.5, 39.5) rot 0  1=GND, 2=RDY, 3=GND, 4=AIN0, 5=AIN1, 6=AIN2, 7=AIN3, 8=V3V3, 9=SDA, 10=SCL
+U2 24LC64-I/SN @(49.5, 23) rot 0  1=GND, 2=GND, 3=GND, 4=GND, 5=SDA, 6=SCL, 7=GND, 8=V3V3
+Routing layer codes: 0 = F.Cu, 1 = B.Cu. The inner planes are separate filled zones, not signal tracks.
+/GND In1.Cu filled polygons: 1
+/V3V3 In2.Cu filled polygons: 1
+Track length excludes via barrels. Plane probes every <=0.1mm on track centerline. Void counts include normal via and through-hole anti-pads. Layer pairs F/In1 GND, B/In2 3V3. Not impedance validation.
+Total routed length 488.5 mm. 40 plated vias 0.6 / 0.3 mm.
+/AIN0 16.89 mm, 0 vias, plane void probes 0/181
+/AIN1 10.38 mm, 0 vias, plane void probes 0/113
+/AIN2 9.95 mm, 0 vias, plane void probes 0/110
+/AIN3 15.89 mm, 0 vias, plane void probes 0/168
+/GND 27.62 mm, 20 vias, plane void probes 0/0
+/IN0 6.88 mm, 0 vias, plane void probes 13/70
+/IN1 6.88 mm, 0 vias, plane void probes 13/70
+/IN2 6.88 mm, 0 vias, plane void probes 13/70
+/IN3 6.88 mm, 0 vias, plane void probes 13/70
+/KEY1 28.19 mm, 0 vias, plane void probes 11/290
+/KEY2 40.08 mm, 0 vias, plane void probes 10/414
+/L0 2.38 mm, 0 vias, plane void probes 0/25
+/L1 2.38 mm, 0 vias, plane void probes 0/25
+/L2 2.38 mm, 0 vias, plane void probes 0/25
+/OK 55.94 mm, 2 vias, plane void probes 35/569
+/RDY 24.40 mm, 2 vias, plane void probes 35/259
+/REC 55.12 mm, 2 vias, plane void probes 35/564
+/RX 11.27 mm, 0 vias, plane void probes 21/116
+/SCL 65.27 mm, 0 vias, plane void probes 24/680
+/SDA 67.98 mm, 4 vias, plane void probes 73/710
+/TX 11.32 mm, 0 vias, plane void probes 25/116
+/V3V3 13.62 mm, 10 vias, plane void probes 0/0
