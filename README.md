@@ -7,6 +7,8 @@ Two four-layer KiCad designs and a closer look at the routing of one of them. Th
 | [![Blue data acquisition carrier](01-field04/preview.png)](01-field04/) | [![Illuminated control panel](02-grid16/preview.png)](02-grid16/) | [![Signal layer detail](03-routing/preview.png)](03-routing/) |
 | A four-input sensor logger for a lab bench | A 16-key panel for a desktop controller | How the same panel could fit a programmable shortcut pad |
 
+[View the three-page Fiverr portfolio (PDF)](Fiverr-PCB-Portfolio.pdf)
+
 ## What's included
 
 Open the Field04.kicad_pro or Grid16.kicad_pro project in KiCad 10 with the official symbol, footprint and 3D libraries installed. The editable schematics and board files are alongside the project files. Each Exports directory contains:
