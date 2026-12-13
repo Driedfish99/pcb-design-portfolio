@@ -1,0 +1,4 @@
+Grid16 Gerber layer count 10 including L1-L4 copper and 2 filled inner layers. Outline has 8 joined endpoints, bounds 0..100 x 0..84 mm.
+NPTH: 4 round holes. All Excellon coordinates and diameters match the saved board at 0.001 mm precision, absolute mm from bottom left.
+PTH: 163 round holes. All Excellon coordinates and diameters match the saved board at 0.001 mm precision, absolute mm from bottom left.
+Static cross-check only. CAM file presence and basic geometry do not validate a factory process or a working device.

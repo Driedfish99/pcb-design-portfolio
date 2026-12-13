@@ -1,0 +1,168 @@
+Grid16 / unbuilt design study / 4 copper layers / 100 x 84 mm
+92 on-board refs, 88 fitted positions, 86 SMT, 2 THT, 4 NPTH mounts, no DNP. CPL = SMT only, lower left (x right/y up), mm. Checked per-reference, angle, side and origin against saved board.
+Board SHA256 666e9b0a456329f10713e19ce6750cfdf3588d271d28ec2eb56e6238b64e4567
+Schematic SHA256 2004092553155be95bda8491c48e931df2d91182fb2665bb5f856f688c927481
+69 endpoint groups incl. singletons. Exact match to design intent and saved pads, incl. repeated switch pins.
+Net labels below omit the leading sheet slash. Pin numbers are physical package numbers.
+C1 100n @(16.65, 25.425) rot 0  1=V3V3, 2=GND
+C2 100n @(16.65, 50.775) rot 0  1=V3V3, 2=GND
+C3 10u @(18.8, 16) rot 0  1=V3V3, 2=GND
+D1 RED @(35.25, 8.5) rot 180  1=GND, 2=L01
+D10 RED @(53.25, 44.5) rot 180  1=GND, 2=L10
+D11 RED @(71.25, 44.5) rot 180  1=GND, 2=L11
+D12 RED @(89.25, 44.5) rot 180  1=GND, 2=L12
+D13 RED @(35.25, 62.5) rot 180  1=GND, 2=L13
+D14 RED @(53.25, 62.5) rot 180  1=GND, 2=L14
+D15 RED @(71.25, 62.5) rot 180  1=GND, 2=L15
+D16 RED @(89.25, 62.5) rot 180  1=GND, 2=L16
+D2 RED @(53.25, 8.5) rot 180  1=GND, 2=L02
+D3 RED @(71.25, 8.5) rot 180  1=GND, 2=L03
+D4 RED @(89.25, 8.5) rot 180  1=GND, 2=L04
+D5 RED @(35.25, 26.5) rot 180  1=GND, 2=L05
+D6 RED @(53.25, 26.5) rot 180  1=GND, 2=L06
+D7 RED @(71.25, 26.5) rot 180  1=GND, 2=L07
+D8 RED @(89.25, 26.5) rot 180  1=GND, 2=L08
+D9 RED @(35.25, 44.5) rot 180  1=GND, 2=L09
+J1 HOST @(9.25, 9) rot 0  1=GND, 2=V3V3, 3=SDA, 4=SCL
+J2 IRQ @(10, 72) rot 0  1=IRQ, 2=GND
+R1 10k @(26.6, 8.5) rot 0  1=V3V3, 2=K01
+R10 10k @(44.6, 44.5) rot 0  1=V3V3, 2=K10
+R11 10k @(62.6, 44.5) rot 0  1=V3V3, 2=K11
+R12 10k @(80.6, 44.5) rot 0  1=V3V3, 2=K12
+R13 10k @(26.6, 62.5) rot 0  1=V3V3, 2=K13
+R14 10k @(44.6, 62.5) rot 0  1=V3V3, 2=K14
+R15 10k @(62.6, 62.5) rot 0  1=V3V3, 2=K15
+R16 10k @(80.6, 62.5) rot 0  1=V3V3, 2=K16
+R17 1k @(35.9, 19.5) rot 0  1=S01, 2=GND
+R18 1k @(53.9, 19.5) rot 0  1=S02, 2=GND
+R19 1k @(71.9, 19.5) rot 0  1=S03, 2=GND
+R2 10k @(44.6, 8.5) rot 0  1=V3V3, 2=K02
+R20 1k @(89.9, 19.5) rot 0  1=S04, 2=GND
+R21 1k @(35.9, 37.5) rot 0  1=S05, 2=GND
+R22 1k @(53.9, 37.5) rot 0  1=S06, 2=GND
+R23 1k @(71.9, 37.5) rot 0  1=S07, 2=GND
+R24 1k @(89.9, 37.5) rot 0  1=S08, 2=GND
+R25 1k @(35.9, 55.5) rot 0  1=S09, 2=GND
+R26 1k @(53.9, 55.5) rot 0  1=S10, 2=GND
+R27 1k @(71.9, 55.5) rot 0  1=S11, 2=GND
+R28 1k @(89.9, 55.5) rot 0  1=S12, 2=GND
+R29 1k @(35.9, 73.5) rot 0  1=S13, 2=GND
+R3 10k @(62.6, 8.5) rot 0  1=V3V3, 2=K03
+R30 1k @(53.9, 73.5) rot 0  1=S14, 2=GND
+R31 1k @(71.9, 73.5) rot 0  1=S15, 2=GND
+R32 1k @(89.9, 73.5) rot 0  1=S16, 2=GND
+R33 1k @(30.4, 8.5) rot 0  1=P01, 2=L01
+R34 1k @(48.4, 8.5) rot 0  1=P02, 2=L02
+R35 1k @(66.4, 8.5) rot 0  1=P03, 2=L03
+R36 1k @(84.4, 8.5) rot 0  1=P04, 2=L04
+R37 1k @(30.4, 26.5) rot 0  1=P05, 2=L05
+R38 1k @(48.4, 26.5) rot 0  1=P06, 2=L06
+R39 1k @(66.4, 26.5) rot 0  1=P07, 2=L07
+R4 10k @(80.6, 8.5) rot 0  1=V3V3, 2=K04
+R40 1k @(84.4, 26.5) rot 0  1=P08, 2=L08
+R41 1k @(30.4, 44.5) rot 0  1=P09, 2=L09
+R42 1k @(48.4, 44.5) rot 0  1=P10, 2=L10
+R43 1k @(66.4, 44.5) rot 0  1=P11, 2=L11
+R44 1k @(84.4, 44.5) rot 0  1=P12, 2=L12
+R45 1k @(30.4, 62.5) rot 0  1=P13, 2=L13
+R46 1k @(48.4, 62.5) rot 0  1=P14, 2=L14
+R47 1k @(66.4, 62.5) rot 0  1=P15, 2=L15
+R48 1k @(84.4, 62.5) rot 0  1=P16, 2=L16
+R49 10k @(5.2, 23) rot 0  1=V3V3, 2=IRQ
+R5 10k @(26.6, 26.5) rot 0  1=V3V3, 2=K05
+R6 10k @(44.6, 26.5) rot 0  1=V3V3, 2=K06
+R7 10k @(62.6, 26.5) rot 0  1=V3V3, 2=K07
+R8 10k @(80.6, 26.5) rot 0  1=V3V3, 2=K08
+R9 10k @(26.6, 44.5) rot 0  1=V3V3, 2=K09
+SW1 KEY @(32, 14) rot 0  1=K01, 2=S01
+SW10 KEY @(50, 50) rot 0  1=K10, 2=S10
+SW11 KEY @(68, 50) rot 0  1=K11, 2=S11
+SW12 KEY @(86, 50) rot 0  1=K12, 2=S12
+SW13 KEY @(32, 68) rot 0  1=K13, 2=S13
+SW14 KEY @(50, 68) rot 0  1=K14, 2=S14
+SW15 KEY @(68, 68) rot 0  1=K15, 2=S15
+SW16 KEY @(86, 68) rot 0  1=K16, 2=S16
+SW2 KEY @(50, 14) rot 0  1=K02, 2=S02
+SW3 KEY @(68, 14) rot 0  1=K03, 2=S03
+SW4 KEY @(86, 14) rot 0  1=K04, 2=S04
+SW5 KEY @(32, 32) rot 0  1=K05, 2=S05
+SW6 KEY @(50, 32) rot 0  1=K06, 2=S06
+SW7 KEY @(68, 32) rot 0  1=K07, 2=S07
+SW8 KEY @(86, 32) rot 0  1=K08, 2=S08
+SW9 KEY @(32, 50) rot 0  1=K09, 2=S09
+U1 TCA9535PWR @(11, 29) rot 0  1=IRQ, 2=GND, 3=GND, 4=K01, 5=K02, 6=K03, 7=K04, 8=K05, 9=K06, 10=K07, 11=K08, 12=GND, 13=K09, 14=K10, 15=K11, 16=K12, 17=K13, 18=K14, 19=K15, 20=K16, 21=GND, 22=SCL, 23=SDA, 24=V3V3
+U2 PCA9685PW @(11, 55) rot 0  1=GND, 2=GND, 3=GND, 4=GND, 5=GND, 6=P01, 7=P02, 8=P03, 9=P04, 10=P05, 11=P06, 12=P07, 13=P08, 14=GND, 15=P09, 16=P10, 17=P11, 18=P12, 19=P13, 20=P14, 21=P15, 22=P16, 23=GND, 24=GND, 25=GND, 26=SCL, 27=SDA, 28=V3V3
+Routing layer codes: 0 = F.Cu, 1 = B.Cu. The inner planes are separate filled zones, not signal tracks.
+/GND In1.Cu filled polygons: 1
+/V3V3 In2.Cu filled polygons: 1
+Track length excludes via barrels. Plane probes every <=0.1mm on track centerline. Void counts include normal via and through-hole anti-pads. Layer pairs F/In1 GND, B/In2 3V3. Not impedance validation.
+Total routed length 2520.5 mm. 157 plated vias 0.6 / 0.3 mm.
+/GND 46.00 mm, 41 vias, plane void probes 0/0
+/IRQ 51.76 mm, 0 vias, plane void probes 11/527
+/K01 38.15 mm, 2 vias, plane void probes 24/393
+/K02 58.91 mm, 2 vias, plane void probes 24/600
+/K03 82.30 mm, 2 vias, plane void probes 24/847
+/K04 101.42 mm, 2 vias, plane void probes 25/1043
+/K05 34.78 mm, 2 vias, plane void probes 24/362
+/K06 56.06 mm, 2 vias, plane void probes 26/580
+/K07 73.24 mm, 4 vias, plane void probes 48/757
+/K08 95.14 mm, 4 vias, plane void probes 48/971
+/K09 33.94 mm, 0 vias, plane void probes 0/350
+/K10 49.03 mm, 0 vias, plane void probes 0/502
+/K11 67.29 mm, 0 vias, plane void probes 0/684
+/K12 85.62 mm, 2 vias, plane void probes 24/873
+/K13 55.84 mm, 4 vias, plane void probes 48/574
+/K14 63.99 mm, 2 vias, plane void probes 27/658
+/K15 76.92 mm, 2 vias, plane void probes 24/788
+/K16 96.24 mm, 2 vias, plane void probes 26/982
+/L01 3.00 mm, 0 vias, plane void probes 0/32
+/L02 3.00 mm, 0 vias, plane void probes 0/32
+/L03 3.00 mm, 0 vias, plane void probes 0/32
+/L04 3.00 mm, 0 vias, plane void probes 0/32
+/L05 3.00 mm, 0 vias, plane void probes 0/32
+/L06 3.00 mm, 0 vias, plane void probes 0/32
+/L07 3.00 mm, 0 vias, plane void probes 0/32
+/L08 3.00 mm, 0 vias, plane void probes 0/32
+/L09 3.00 mm, 0 vias, plane void probes 0/32
+/L10 3.00 mm, 0 vias, plane void probes 0/32
+/L11 3.00 mm, 0 vias, plane void probes 0/32
+/L12 3.00 mm, 0 vias, plane void probes 0/32
+/L13 3.00 mm, 0 vias, plane void probes 0/32
+/L14 3.00 mm, 0 vias, plane void probes 0/32
+/L15 3.00 mm, 0 vias, plane void probes 0/32
+/L16 3.00 mm, 0 vias, plane void probes 0/32
+/P01 61.95 mm, 2 vias, plane void probes 24/635
+/P02 76.21 mm, 4 vias, plane void probes 48/782
+/P03 101.62 mm, 2 vias, plane void probes 24/1036
+/P04 95.25 mm, 10 vias, plane void probes 122/984
+/P05 47.10 mm, 4 vias, plane void probes 48/482
+/P06 56.93 mm, 8 vias, plane void probes 96/585
+/P07 71.29 mm, 6 vias, plane void probes 72/735
+/P08 90.90 mm, 6 vias, plane void probes 74/934
+/P09 25.45 mm, 2 vias, plane void probes 24/263
+/P10 39.85 mm, 4 vias, plane void probes 52/409
+/P11 57.66 mm, 4 vias, plane void probes 48/588
+/P12 75.99 mm, 6 vias, plane void probes 72/781
+/P13 18.18 mm, 0 vias, plane void probes 0/188
+/P14 36.44 mm, 0 vias, plane void probes 0/371
+/P15 54.70 mm, 2 vias, plane void probes 26/559
+/P16 73.01 mm, 2 vias, plane void probes 24/741
+/S01 12.79 mm, 0 vias, plane void probes 0/133
+/S02 12.79 mm, 0 vias, plane void probes 0/133
+/S03 12.79 mm, 0 vias, plane void probes 0/133
+/S04 12.79 mm, 0 vias, plane void probes 0/133
+/S05 12.79 mm, 0 vias, plane void probes 0/133
+/S06 12.79 mm, 0 vias, plane void probes 0/133
+/S07 12.79 mm, 0 vias, plane void probes 0/133
+/S08 12.79 mm, 0 vias, plane void probes 0/133
+/S09 12.79 mm, 0 vias, plane void probes 0/133
+/S10 12.79 mm, 0 vias, plane void probes 0/133
+/S11 12.79 mm, 0 vias, plane void probes 0/133
+/S12 12.79 mm, 0 vias, plane void probes 0/133
+/S13 12.79 mm, 0 vias, plane void probes 0/133
+/S14 12.79 mm, 0 vias, plane void probes 0/133
+/S15 12.79 mm, 0 vias, plane void probes 0/133
+/S16 12.79 mm, 0 vias, plane void probes 0/133
+/SCL 50.11 mm, 2 vias, plane void probes 40/519
+/SDA 44.96 mm, 0 vias, plane void probes 13/463
+/V3V3 23.62 mm, 20 vias, plane void probes 0/0
