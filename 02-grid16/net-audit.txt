@@ -1,30 +1,43 @@
 Grid16 / unbuilt design study / 4 copper layers / 100 x 84 mm
-92 on-board refs, 88 fitted positions, 86 SMT, 2 THT, 4 NPTH mounts, no DNP. CPL = SMT only, lower left (x right/y up), mm. Checked per-reference, angle, side and origin against saved board.
-Board SHA256 666e9b0a456329f10713e19ce6750cfdf3588d271d28ec2eb56e6238b64e4567
-Schematic SHA256 2004092553155be95bda8491c48e931df2d91182fb2665bb5f856f688c927481
-69 endpoint groups incl. singletons. Exact match to design intent and saved pads, incl. repeated switch pins.
+114 on-board refs, 104 fitted positions, 103 SMD plus J1 with SMT contacts and slotted shield anchors, 4 NPTH mounts, 6 bare test pads. CPL = 104 placements per KiCad SMT filter, lower left (x right/y up), mm. Checked per-reference, angle, side and origin against saved board.
+Board SHA256 19064c8c4a7e241ad34ed5e9d38ce28d0fe56e63aa05bac985a5871250e4eada
+Schematic SHA256 5ecccbe43c8bc5f1548265a475c4cf81e8f40da37dea1d36a89bbf92a9ca3cc7
+99 endpoint groups incl. singletons. Exact match to design intent and saved pads, incl. repeated switch pins.
 Net labels below omit the leading sheet slash. Pin numbers are physical package numbers.
-C1 100n @(16.65, 25.425) rot 0  1=V3V3, 2=GND
+C1 100n @(16.65, 28.425) rot 0  1=V3V3, 2=GND
+C10 100n @(13.65, 26) rot 0  1=NRST, 2=GND
+C11 100n @(10.45, 11.5) rot 180  1=VBUS, 2=GND
+C12 4.7u @(21.88, 12) rot 0  1=V3V3, 2=GND
 C2 100n @(16.65, 50.775) rot 0  1=V3V3, 2=GND
-C3 10u @(18.8, 16) rot 0  1=V3V3, 2=GND
-D1 RED @(35.25, 8.5) rot 180  1=GND, 2=L01
-D10 RED @(53.25, 44.5) rot 180  1=GND, 2=L10
-D11 RED @(71.25, 44.5) rot 180  1=GND, 2=L11
-D12 RED @(89.25, 44.5) rot 180  1=GND, 2=L12
-D13 RED @(35.25, 62.5) rot 180  1=GND, 2=L13
-D14 RED @(53.25, 62.5) rot 180  1=GND, 2=L14
-D15 RED @(71.25, 62.5) rot 180  1=GND, 2=L15
-D16 RED @(89.25, 62.5) rot 180  1=GND, 2=L16
-D2 RED @(53.25, 8.5) rot 180  1=GND, 2=L02
-D3 RED @(71.25, 8.5) rot 180  1=GND, 2=L03
-D4 RED @(89.25, 8.5) rot 180  1=GND, 2=L04
-D5 RED @(35.25, 26.5) rot 180  1=GND, 2=L05
-D6 RED @(53.25, 26.5) rot 180  1=GND, 2=L06
-D7 RED @(71.25, 26.5) rot 180  1=GND, 2=L07
-D8 RED @(89.25, 26.5) rot 180  1=GND, 2=L08
-D9 RED @(35.25, 44.5) rot 180  1=GND, 2=L09
-J1 HOST @(9.25, 9) rot 0  1=GND, 2=V3V3, 3=SDA, 4=SCL
-J2 IRQ @(10, 72) rot 0  1=IRQ, 2=GND
+C3 4.7u @(7.9, 23.9) rot 180  1=V3V3, 2=GND
+C4 2.2u @(2.49, 10.02) rot 0  1=VBUS, 2=GND
+C5 2.2u @(6.42, 10) rot 0  1=V3V3, 2=GND
+C6 100n @(11.3, 24.18) rot 180  1=V3V3, 2=GND
+C7 100n @(18.42, 12.0) rot 0  1=V3V3, 2=GND
+C8 10n @(16.05, 24.2) rot 0  1=V3V3, 2=GND
+C9 1u @(20.28, 24.25) rot 0  1=V3V3, 2=GND
+D1 GREEN @(35.25, 8.5) rot 180  1=GND, 2=L01
+D10 GREEN @(53.25, 44.5) rot 180  1=GND, 2=L10
+D11 GREEN @(71.25, 44.5) rot 180  1=GND, 2=L11
+D12 GREEN @(89.25, 44.5) rot 180  1=GND, 2=L12
+D13 GREEN @(35.25, 62.5) rot 180  1=GND, 2=L13
+D14 GREEN @(53.25, 62.5) rot 180  1=GND, 2=L14
+D15 GREEN @(71.25, 62.5) rot 180  1=GND, 2=L15
+D16 GREEN @(89.25, 62.5) rot 180  1=GND, 2=L16
+D17 USBLC6-2SC6 @(14, 10.5) rot 90  1=USB_DP, 2=GND, 3=USB_DM, 4=USB_DM, 5=VBUS, 6=USB_DP
+D2 GREEN @(53.25, 8.5) rot 180  1=GND, 2=L02
+D3 GREEN @(71.25, 8.5) rot 180  1=GND, 2=L03
+D4 GREEN @(89.25, 8.5) rot 180  1=GND, 2=L04
+D5 GREEN @(35.25, 26.5) rot 180  1=GND, 2=L05
+D6 GREEN @(53.25, 26.5) rot 180  1=GND, 2=L06
+D7 GREEN @(71.25, 26.5) rot 180  1=GND, 2=L07
+D8 GREEN @(89.25, 26.5) rot 180  1=GND, 2=L08
+D9 GREEN @(35.25, 44.5) rot 180  1=GND, 2=L09
+H1 M2.5 @(4, 4) rot 0  
+H2 M2.5 @(96, 4) rot 0  
+H3 M2.5 @(4, 80) rot 0  
+H4 M2.5 @(96, 80) rot 0  
+J1 TYPE-C-31-M-12 @(14, 3) rot 180  A1=GND, A4=VBUS, A5=CC1, A6=USB_DP, A7=USB_DM, A8=NC, A9=VBUS, A12=GND, B1=GND, B4=VBUS, B5=CC2, B6=USB_DP, B7=USB_DM, B8=NC, B9=VBUS, B12=GND, SH=GND
 R1 10k @(26.6, 8.5) rot 0  1=V3V3, 2=K01
 R10 10k @(44.6, 44.5) rot 0  1=V3V3, 2=K10
 R11 10k @(62.6, 44.5) rot 0  1=V3V3, 2=K11
@@ -68,8 +81,13 @@ R45 1k @(30.4, 62.5) rot 0  1=P13, 2=L13
 R46 1k @(48.4, 62.5) rot 0  1=P14, 2=L14
 R47 1k @(66.4, 62.5) rot 0  1=P15, 2=L15
 R48 1k @(84.4, 62.5) rot 0  1=P16, 2=L16
-R49 10k @(5.2, 23) rot 0  1=V3V3, 2=IRQ
+R49 10k @(5, 26.6) rot 0  1=V3V3, 2=IRQ
 R5 10k @(26.6, 26.5) rot 0  1=V3V3, 2=K05
+R50 5.1k @(17.85, 9.65) rot 0  1=CC1, 2=GND
+R51 5.1k @(9.65, 9.65) rot 180  1=CC2, 2=GND
+R52 4.7k @(6.65, 18.05) rot 0  1=V3V3, 2=SCL
+R53 4.7k @(6.65, 19.85) rot 0  1=V3V3, 2=SDA
+R54 10k @(6.65, 21.44) rot 180  1=BOOT0, 2=GND
 R6 10k @(44.6, 26.5) rot 0  1=V3V3, 2=K06
 R7 10k @(62.6, 26.5) rot 0  1=V3V3, 2=K07
 R8 10k @(80.6, 26.5) rot 0  1=V3V3, 2=K08
@@ -90,31 +108,42 @@ SW6 KEY @(50, 32) rot 0  1=K06, 2=S06
 SW7 KEY @(68, 32) rot 0  1=K07, 2=S07
 SW8 KEY @(86, 32) rot 0  1=K08, 2=S08
 SW9 KEY @(32, 50) rot 0  1=K09, 2=S09
-U1 TCA9535PWR @(11, 29) rot 0  1=IRQ, 2=GND, 3=GND, 4=K01, 5=K02, 6=K03, 7=K04, 8=K05, 9=K06, 10=K07, 11=K08, 12=GND, 13=K09, 14=K10, 15=K11, 16=K12, 17=K13, 18=K14, 19=K15, 20=K16, 21=GND, 22=SCL, 23=SDA, 24=V3V3
+TP1 VTREF @(4, 40) rot 0  1=V3V3
+TP2 GND @(6.54, 40) rot 0  1=GND
+TP3 SWDIO @(9.08, 40) rot 0  1=SWDIO
+TP4 SWCLK @(11.62, 40) rot 0  1=SWCLK
+TP5 NRST @(14.16, 40) rot 0  1=NRST
+TP6 BOOT0 @(16.7, 40) rot 0  1=BOOT0
+U1 TCA9535PWR @(11, 32) rot 0  1=IRQ, 2=GND, 3=GND, 4=K01, 5=K02, 6=K03, 7=K04, 8=K05, 9=K06, 10=K07, 11=K08, 12=GND, 13=K09, 14=K10, 15=K11, 16=K12, 17=K13, 18=K14, 19=K15, 20=K16, 21=GND, 22=SCL, 23=SDA, 24=V3V3
 U2 PCA9685PW @(11, 55) rot 0  1=GND, 2=GND, 3=GND, 4=GND, 5=GND, 6=P01, 7=P02, 8=P03, 9=P04, 10=P05, 11=P06, 12=P07, 13=P08, 14=GND, 15=P09, 16=P10, 17=P11, 18=P12, 19=P13, 20=P14, 21=P15, 22=P16, 23=GND, 24=GND, 25=GND, 26=SCL, 27=SDA, 28=V3V3
+U3 STM32F042K6T6 @(14.8, 18.25) rot 90  1=V3V3, 2=NC, 3=NC, 4=NRST, 5=V3V3, 6=NC, 7=NC, 8=NC, 9=NC, 10=NC, 11=NC, 12=NC, 13=NC, 14=NC, 15=NC, 16=GND, 17=V3V3, 18=NC, 19=NC, 20=NC, 21=USB_DM, 22=USB_DP, 23=SWDIO, 24=SWCLK, 25=NC, 26=NC, 27=NC, 28=IRQ, 29=SCL, 30=SDA, 31=BOOT0, 32=GND
+U4 AP2112K-3.3 @(4.2, 13.05) rot 0  1=VBUS, 2=GND, 3=VBUS, 4=NC, 5=V3V3
 Routing layer codes: 0 = F.Cu, 1 = B.Cu. The inner planes are separate filled zones, not signal tracks.
 /GND In1.Cu filled polygons: 1
 /V3V3 In2.Cu filled polygons: 1
 Track length excludes via barrels. Plane probes every <=0.1mm on track centerline. Void counts include normal via and through-hole anti-pads. Layer pairs F/In1 GND, B/In2 3V3. Not impedance validation.
-Total routed length 2520.5 mm. 157 plated vias 0.6 / 0.3 mm.
-/GND 46.00 mm, 41 vias, plane void probes 0/0
-/IRQ 51.76 mm, 0 vias, plane void probes 11/527
-/K01 38.15 mm, 2 vias, plane void probes 24/393
-/K02 58.91 mm, 2 vias, plane void probes 24/600
-/K03 82.30 mm, 2 vias, plane void probes 24/847
-/K04 101.42 mm, 2 vias, plane void probes 25/1043
-/K05 34.78 mm, 2 vias, plane void probes 24/362
-/K06 56.06 mm, 2 vias, plane void probes 26/580
-/K07 73.24 mm, 4 vias, plane void probes 48/757
-/K08 95.14 mm, 4 vias, plane void probes 48/971
-/K09 33.94 mm, 0 vias, plane void probes 0/350
-/K10 49.03 mm, 0 vias, plane void probes 0/502
-/K11 67.29 mm, 0 vias, plane void probes 0/684
-/K12 85.62 mm, 2 vias, plane void probes 24/873
-/K13 55.84 mm, 4 vias, plane void probes 48/574
-/K14 63.99 mm, 2 vias, plane void probes 27/658
-/K15 76.92 mm, 2 vias, plane void probes 24/788
-/K16 96.24 mm, 2 vias, plane void probes 26/982
+Total routed length 2829.5 mm. 227 plated vias 0.6 / 0.3 mm.
+/BOOT0 28.19 mm, 2 vias, plane void probes 24/297
+/CC1 3.42 mm, 0 vias, plane void probes 0/39
+/CC2 6.56 mm, 2 vias, plane void probes 24/72
+/GND 66.89 mm, 58 vias, plane void probes 0/0
+/IRQ 14.97 mm, 2 vias, plane void probes 26/164
+/K01 52.59 mm, 2 vias, plane void probes 24/543
+/K02 72.05 mm, 2 vias, plane void probes 26/744
+/K03 94.11 mm, 2 vias, plane void probes 24/964
+/K04 114.64 mm, 2 vias, plane void probes 24/1178
+/K05 48.82 mm, 4 vias, plane void probes 58/506
+/K06 64.70 mm, 8 vias, plane void probes 98/675
+/K07 88.15 mm, 6 vias, plane void probes 74/914
+/K08 114.97 mm, 6 vias, plane void probes 86/1207
+/K09 30.94 mm, 0 vias, plane void probes 0/320
+/K10 47.79 mm, 0 vias, plane void probes 0/489
+/K11 66.05 mm, 2 vias, plane void probes 24/673
+/K12 84.81 mm, 2 vias, plane void probes 30/865
+/K13 52.84 mm, 4 vias, plane void probes 48/544
+/K14 60.99 mm, 2 vias, plane void probes 24/627
+/K15 75.32 mm, 2 vias, plane void probes 24/771
+/K16 92.95 mm, 2 vias, plane void probes 24/951
 /L01 3.00 mm, 0 vias, plane void probes 0/32
 /L02 3.00 mm, 0 vias, plane void probes 0/32
 /L03 3.00 mm, 0 vias, plane void probes 0/32
@@ -131,21 +160,22 @@ Total routed length 2520.5 mm. 157 plated vias 0.6 / 0.3 mm.
 /L14 3.00 mm, 0 vias, plane void probes 0/32
 /L15 3.00 mm, 0 vias, plane void probes 0/32
 /L16 3.00 mm, 0 vias, plane void probes 0/32
-/P01 61.95 mm, 2 vias, plane void probes 24/635
-/P02 76.21 mm, 4 vias, plane void probes 48/782
-/P03 101.62 mm, 2 vias, plane void probes 24/1036
-/P04 95.25 mm, 10 vias, plane void probes 122/984
-/P05 47.10 mm, 4 vias, plane void probes 48/482
-/P06 56.93 mm, 8 vias, plane void probes 96/585
-/P07 71.29 mm, 6 vias, plane void probes 72/735
-/P08 90.90 mm, 6 vias, plane void probes 74/934
+/NRST 24.43 mm, 4 vias, plane void probes 48/263
+/P01 60.06 mm, 6 vias, plane void probes 72/623
+/P02 75.68 mm, 8 vias, plane void probes 100/790
+/P03 92.88 mm, 10 vias, plane void probes 120/958
+/P04 126.34 mm, 4 vias, plane void probes 48/1285
+/P05 45.85 mm, 4 vias, plane void probes 50/478
+/P06 57.88 mm, 6 vias, plane void probes 83/594
+/P07 82.23 mm, 6 vias, plane void probes 74/863
+/P08 100.33 mm, 6 vias, plane void probes 72/1033
 /P09 25.45 mm, 2 vias, plane void probes 24/263
 /P10 39.85 mm, 4 vias, plane void probes 52/409
-/P11 57.66 mm, 4 vias, plane void probes 48/588
-/P12 75.99 mm, 6 vias, plane void probes 72/781
+/P11 58.79 mm, 4 vias, plane void probes 58/599
+/P12 79.26 mm, 6 vias, plane void probes 85/818
 /P13 18.18 mm, 0 vias, plane void probes 0/188
 /P14 36.44 mm, 0 vias, plane void probes 0/371
-/P15 54.70 mm, 2 vias, plane void probes 26/559
+/P15 54.70 mm, 2 vias, plane void probes 26/558
 /P16 73.01 mm, 2 vias, plane void probes 24/741
 /S01 12.79 mm, 0 vias, plane void probes 0/133
 /S02 12.79 mm, 0 vias, plane void probes 0/133
@@ -163,6 +193,11 @@ Total routed length 2520.5 mm. 157 plated vias 0.6 / 0.3 mm.
 /S14 12.79 mm, 0 vias, plane void probes 0/133
 /S15 12.79 mm, 0 vias, plane void probes 0/133
 /S16 12.79 mm, 0 vias, plane void probes 0/133
-/SCL 50.11 mm, 2 vias, plane void probes 40/519
-/SDA 44.96 mm, 0 vias, plane void probes 13/463
-/V3V3 23.62 mm, 20 vias, plane void probes 0/0
+/SCL 43.20 mm, 4 vias, plane void probes 69/457
+/SDA 43.07 mm, 2 vias, plane void probes 33/454
+/SWCLK 31.01 mm, 2 vias, plane void probes 25/322
+/SWDIO 32.54 mm, 2 vias, plane void probes 24/338
+/USB_DM 10.30 mm, 0 vias, plane void probes 0/118
+/USB_DP 10.30 mm, 0 vias, plane void probes 0/118
+/V3V3 41.10 mm, 29 vias, plane void probes 0/0
+/VBUS 32.28 mm, 4 vias, plane void probes 66/351

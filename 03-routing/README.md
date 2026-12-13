@@ -1,10 +1,10 @@
-# Grid16 · Four-layer routing study
+# Grid16 Rev B · USB-C routing detail
 
-![Front and back copper with assembly detail](preview.png)
+![USB D+ and D− on the front layer](preview.png)
 
-**Product concept** — The same Grid16 panel could serve as a programmable shortcut pad for editing software. A companion microcontroller would map keys to USB shortcuts. The panel itself communicates over I²C. This is a layout study of the second board, not a third fabricated device.
+This view magnifies the rear connector on [Grid16](../02-grid16/). Follow the lime D+ and mint D− traces from J1 through D17 to U3. The duplicated USB contacts allow the plug to be flipped. Both nets stay on the front layer over the inner ground plane with zero signal vias.
 
-The routing example shows the fan-out near the input expander. Orange marks front traces and blue marks back traces. The original trace coordinates and widths are in the editable board, with two continuous internal reference planes.
+Each data net contains 10.30 mm of total track, including the branches to the duplicated contacts. These totals do not establish equal electrical delay or controlled impedance. Check the fabricator's stack-up, the reference plane and the differential geometry before fabrication.
 
 | Copper | Function | Plot |
 |---|---|---|
@@ -12,6 +12,6 @@ The routing example shows the fan-out near the input expander. Orange marks fron
 | L2 | Ground | [GND plane](../02-grid16/Exports/In1.Cu-Plane.svg) |
 | L3 | 3.3 V | [3V3 plane](../02-grid16/Exports/In2.Cu-Plane.svg) |
 
-The current draft uses 157 plated vias and 2,520.5 mm of traces, excluding via barrels. P04 changes layers ten times. Review that run, the parallel PWM and key traces, and the SCL clearance near C3 before a prototype. The artwork is a visualization, not a controlled-impedance or signal-integrity result.
+The board uses 227 plated vias and 2,829.5 mm of tracks, excluding via barrels. Review P03 and the parallel LED and key traces during prototype testing.
 
-[Review the board](../02-grid16/Grid16.kicad_pcb) · [Read the net audit](../02-grid16/net-audit.txt) · [Portfolio](../)
+[Editable layout](../02-grid16/Grid16.kicad_pcb) · [Net audit](../02-grid16/net-audit.txt) · [Coordinates](../02-grid16/data-notes.md) · [Portfolio](../)

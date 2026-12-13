@@ -1,31 +1,25 @@
 # Fiverr PCB Design Portfolio
 
-Two four-layer KiCad designs and a closer look at the routing of one of them. These are original pre-prototype CAD studies for my Fiverr PCB design service. They have not been fabricated or bench-tested.
+I design circuits, draw schematics, route PCBs and prepare files for fabrication and assembly. These two four-layer designs show how those decisions affect the way someone uses a product. The third view follows the USB data path on the controller.
 
-| [01 · Field04](01-field04/) | [02 · Grid16](02-grid16/) | [03 · Routing detail](03-routing/) |
+[Three-page portfolio](Fiverr-PCB-Portfolio.pdf) · [Assembly animation](02-grid16/Preview/Grid16-USB-MIDI.mp4) · [Interactive model](02-grid16/Preview/Grid16-USB-MIDI.html)
+
+| [Grid16 Rev B](02-grid16/) | [Field04 Rev A](01-field04/) | [Grid16 routing](03-routing/) |
 |:--|:--|:--|
-| [![Blue data acquisition carrier](01-field04/preview.png)](01-field04/) | [![Illuminated control panel](02-grid16/preview.png)](02-grid16/) | [![Signal layer detail](03-routing/preview.png)](03-routing/) |
-| A four-input sensor logger for a lab bench | A 16-key panel for a desktop controller | How the same panel could fit a programmable shortcut pad |
+| [![Exploded view of the controller](02-grid16/preview.png)](02-grid16/) | [![Four analog terminals on Field04](01-field04/preview.png)](01-field04/) | [![USB-C routing detail](03-routing/preview.png)](03-routing/) |
+| Map 16 keys to a mixer and display its state with green LEDs. | Sample four analog inputs on a lab bench. | Follow D+ and D− from the rear connector to the STM32. |
 
-[View the three-page Fiverr portfolio (PDF)](Fiverr-PCB-Portfolio.pdf)
+## Two independent USB devices
 
-## What's included
+Grid16 Rev B replaces the old vertical I²C panel connector with a rear-facing USB-C receptacle and an onboard microcontroller. Its [bench firmware and MIDI demo](02-grid16/Firmware/) use notes 36–51. Field04 uses the Pico H Micro-USB port. Its J5 header is reserved for an internal accessory. **Do not connect J5 to Grid16 Rev B.** See the [Field04 enclosure review](01-field04/Field04-access.md) for cable, screwdriver and mounting clearance.
 
-Open the Field04.kicad_pro or Grid16.kicad_pro project in KiCad 10 with the official symbol, footprint and 3D libraries installed. The editable schematics and board files are alongside the project files. Each Exports directory contains:
+## Files and verification
 
-- A schematic PDF, outer routing view and two inner plane plots
-- Gerbers with separate plated and non-plated Excellon drill files
-- Engineering BOM, surface-mount placement list and full assembly map
+Open either .kicad_pro file in KiCad 10 with the official libraries installed. Each Exports folder contains a schematic PDF, copper plots, Gerbers, drill files, an engineering BOM, placement data and an assembly map. The board and schematic files are editable. To use the interactive model, download the HTML file and open it locally in a WebGL browser.
 
-The manufacturing exports are **drafts for review**. Finalize part numbers, factory rotations, the stack-up, protection and mechanical fit before ordering. The Pico is a purchased module. There is no application firmware in this repository. The views use representative library models and illustrative solder mask colors.
+Both boards are **unbuilt CAD studies**. KiCad 10.0.8 reported zero ERC and DRC violations in the recorded checks, no disconnected items and no schematic-to-board differences. Each board includes the reports, net audit and manufacturing file checks. The Grid16 firmware was exercised in software. Field04 has no application firmware here.
 
-## How the boards fit together
-
-Field04 supplies 3.3 V and I²C to Grid16. The four contacts on Field04 J5 and Grid16 J1 are numbered identically: GND, 3V3, SDA, SCL. The short 1:1 cable is intended for a powered-down connection. A combined prototype could use the keys to select a sensor channel or mark a sample, with LEDs showing the active selection.
-
-## Review scope
-
-KiCad 10.0.8 reported zero ERC and DRC errors or warnings, no disconnected items and no schematic-to-board discrepancies. See each project's erc.json, final.json, net-audit.txt and cam-check.txt. These are static design checks. AI assistance was used for design generation and review. A separate Claude Fable 5.2 review covered the CAD samples and their presentation. No physical performance, certification or client deployment is claimed.
+The manufacturing exports are drafts. Confirm parts, rotations, stack-up, protection and mechanical fit before ordering. The enclosure, indicator behavior and desktop sequence are design illustrations. No physical testing, certification or client deployment is claimed. AI tools assisted with design and documentation. Claude Fable 5.2 separately reviewed the Grid16 electrical design, gallery images and PDF for portfolio use. The KiCad preview now includes a simplified J1 display model.
 
 ## References
 

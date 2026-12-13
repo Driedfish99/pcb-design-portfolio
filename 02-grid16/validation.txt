@@ -1,4 +1,4 @@
-On-board references 92, groups 69, missing assignments []
+On-board references 114, groups 99, missing assignments []
 Missing groups []
 Unexpected groups []
 KiCad 10.0.8
